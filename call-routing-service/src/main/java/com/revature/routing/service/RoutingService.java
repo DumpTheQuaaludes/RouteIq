@@ -1,5 +1,5 @@
 package com.revature.routing.service;
 
-public class AgentService
+public class RoutingService
 {
 }

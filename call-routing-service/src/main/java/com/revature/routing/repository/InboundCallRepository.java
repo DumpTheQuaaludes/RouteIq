@@ -1,5 +1,6 @@
 package com.revature.routing.repository;
 
-public interface AgentRepository
+
+public interface InboundCallRepository
 {
 }
