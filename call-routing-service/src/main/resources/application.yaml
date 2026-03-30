@@ -6,7 +6,7 @@ spring:
     name: call-routing-service
 
   artemis:
-    model: native
+    mode: native
     broker-url: tcp://localhost:61616
     user: admin
     password: admin
