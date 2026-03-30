@@ -1,14 +1,29 @@
 package com.revature.routing.model;
 
+import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlProperty;
+import com.fasterxml.jackson.dataformat.xml.annotation.JacksonXmlRootElement;
 import com.revature.routing.enums.CallCategory;
 
+import java.time.LocalDateTime;
 import java.util.Objects;
 
+@JacksonXmlRootElement(localName = "CallEvent")
 public class CallEvent
 {
+    @JacksonXmlProperty(localName = "callId")
     private String callId;
-    private String callNumber;
+
+    @JacksonXmlProperty(localName = "callCategory")
     private CallCategory callCategory;
+
+    @JacksonXmlProperty(localName = "callNumber")
+    private String callNumber;
+
+    @JacksonXmlProperty(localName = "callName")
+    private String callName;
+
+    @JacksonXmlProperty(localName = "timestamp")
+    private LocalDateTime timestamp;
 
     public CallEvent()
     {
