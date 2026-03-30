@@ -18,6 +18,11 @@ public class RoutingService
     {
         InboundCall call = new InboundCall();
         call.setCallId(event.getCallId());
+        call.setCallNumber(event.getCallNumber());
+        call.setCallCategory(event.getCallCategory());
+
+        //TODO
+        inboundCallRepository.save(call);
     }
 
 }
